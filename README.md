@@ -1,4 +1,8 @@
 # Supermarket
+<!-- ressl-badges -->
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+![Ruby](https://img.shields.io/badge/Ruby-CC342D)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 [![Build Status](https://travis-ci.org/chef/supermarket.svg?branch=master)](https://travis-ci.org/chef/supermarket)
 [![Code Climate](https://codeclimate.com/github/chef/supermarket.svg)](https://codeclimate.com/github/chef/supermarket)
